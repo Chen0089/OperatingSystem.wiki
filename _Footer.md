@@ -1,1 +1,1 @@
-> I am not bottomless!That's all things in this wiki.Bye for now~
+> I am not bottomless!That's things in this wiki.Bye for now~
