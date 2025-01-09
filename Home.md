@@ -1,4 +1,5 @@
-# Welcome to the OperatingSystem wiki!
+# Wiki home
+### Welcome to the OperatingSystem wiki!
 This wiki will show you sth:
 * commands
 * how to control it
@@ -6,4 +7,4 @@ This wiki will show you sth:
 
 ***
 ## nav
-[Commands](cmd.md)
+### [Commands](command)
