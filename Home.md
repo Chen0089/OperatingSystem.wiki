@@ -7,4 +7,4 @@ This wiki will show you sth:
 
 ***
 ## nav
-### [Commands](command)
+### [Commands](commands)
