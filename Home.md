@@ -8,3 +8,4 @@ This wiki will show you sth:
 ***
 ## nav
 ### [Commands](commands)
+### [Releases](releases)
