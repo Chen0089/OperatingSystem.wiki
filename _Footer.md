@@ -1,0 +1,1 @@
+> That's all things in this wiki.Bye for now~
