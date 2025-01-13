@@ -1,5 +1,5 @@
 # Releases
-## Lateset-1.0.0
+## Latest-1.0.0
 https://wwfl.lanzou/ [delete this] w.com/iru6y2klvpgb
 password:GTHB
 ## history
