@@ -9,4 +9,4 @@ This wiki will show you sth:
 ## nav
 ### [Commands](commands)
 ### [Releases](releases)
-### [For coders](proNav)
+### [For coders](professional)
