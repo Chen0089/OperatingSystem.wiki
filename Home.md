@@ -10,3 +10,4 @@ This wiki will show you sth:
 ### [Commands](commands)
 ### [Releases](releases)
 ### [For coders](professional)
+### [Errcodes](errCodes)
