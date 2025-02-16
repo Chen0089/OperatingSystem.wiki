@@ -1,14 +1,13 @@
-# 错误代码对照表
+# Error code comparison table
 
-## 返回值错误代码
-0 表示正常  
-1 统一使用1来表示错误，剩下的去看错误报告  
+## Return value error code
+0 means normal  
+1 Use 1 uniformly to indicate the error, and the rest to see the error report.  
 
-## 错误报告的错误代码
-0:表示正常，一般只要正常关闭再启动就会把错误报告的错误代码和错误原因分别改成"0"、"正常了嘿嘿"  
-10:表示并没有成功地保存或者写入文件，建议把"以管理员权限运行"打开  
-NULL：表示这个错误没有录入，建议点击上方issue来上报bug，需要提供详细的发生错误的步骤，让我们可以复现问题，并留下邮箱。如果无法复现，我们可以通过邮箱联系您，您可以拍视频给我们（因为我们确实不方便收整的一台电脑）  
-> 其实没有录入就是只要在表里没有找到就返回NULL，所以我在代码里留的错误代码经常奇奇怪怪的————comeondeweim  
-
-## 依赖项或者标准库函数里的错误代码
-**我们也不知道具体原因，后续可能会修**
+## The error code of the error report
+0: Indicates normal. Generally, as long as it is closed and started normally, the error code and the cause of the error report will be changed to "0" and "normal" respectively.  
+10: It means that the file has not been saved or written successfully. It is recommended to turn on "Run with administrator rights"  
+NULL: It means that this error has not been entered. It is recommended to click the issue above to report the bug. We need to provide detailed steps for the error so that we can reproduce the problem and leave the mailbox. If it can't be reproduced, we can contact you by email, and you can take a video for us (because it's really inconvenient for us to complete a computer)  
+> In fact, if it is not entered, it will return NULL as long as it is not found in the table, so the error code I leave in the code is often strange——comeondeweim  
+## Error code in dependency or standard library function
+**We don't know the specific reason, and it may be repaired in the future.**
